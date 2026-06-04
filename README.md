@@ -1,4 +1,4 @@
-# Project Title
+# PredictaFlow
 
 Final project for the Building AI course
 
